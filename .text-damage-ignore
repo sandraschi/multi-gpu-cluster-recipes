@@ -1,0 +1,3 @@
+# Files that contain control chars, mojibake or literal \u2014 on purpose.
+# Read by fleet-ci scripts/check-text-damage.py (text damage guard). One glob per line.
+CONTRIBUTING.md
